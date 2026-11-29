@@ -5,10 +5,10 @@
 ! Issues: https://github.com/hagezi/dns-blocklists/issues
 ! Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ! Expires: 8 hours
-! Last modified: 21 Nov 2026 22:55 UTC
-! Version: 2026.1121.2255.21
+! Last modified: 28 Nov 2026 22:52 UTC
+! Version: 2026.1128.2252.27
 ! Syntax: AdBlock
-! Number of entries: 9769
+! Number of entries: 9714
 !
 ||a.189.cn^
 ||t.2merkato.com^
@@ -208,7 +208,6 @@
 ||short.com.vn^
 ||shortlink.com.au^
 ||shortlinks.com.br^
-||shortlinks.com.tr^
 ||siteonizleme.com.tr^
 ||solinks.com.br^
 ||spaceframegroup.com.au^
@@ -296,7 +295,6 @@
 ||revrocket.eq-aibridge.com^
 ||s.et4.de^
 ||dwzz.eu.org^
-||ping.fb-cdn.net^
 ||lnk.fd-serv.com^
 ||link.feeturre.com^
 ||linkko.fikydex.com^
@@ -324,8 +322,6 @@
 ||link.goglogo.com^
 ||share.goingsocial.gr^
 ||go.goodmotion.de^
-||go.vic.gov.au^
-||go.gov.sg^
 ||urlx.graphicwallet.com^
 ||traffic.greenwingsmarketing.com^
 ||lnk.growflow.com^
@@ -485,7 +481,6 @@
 ||bio.mytsi.org^
 ||app.myvcrd.com^
 ||links.nanoleaf.me^
-||go.nasa.gov^
 ||on.natgeo.com^
 ||go.navi.gg^
 ||on.nba.com^
@@ -510,8 +505,6 @@
 ||go.nowth.is^
 ||go.nsd.org^
 ||li.nuabee.fr^
-||on.ny.gov^
-||on.nyc.gov^
 ||on.nypl.org^
 ||link.oarc.uk^
 ||url.odds.team^
@@ -523,6 +516,7 @@
 ||url-server-75g5.onrender.com^
 ||sh.oo.gd^
 ||n.opn.tl^
+||url.optidiscover.com^
 ||url.fti.or.th^
 ||user.spring8.or.jp^
 ||s.wiz.or.id^
@@ -550,7 +544,6 @@
 ||videos.pbi.tools^
 ||to.pbs.org^
 ||go.pedido.me^
-||link.peds.to^
 ||p.pee.ee^
 ||safelink.pengembangsebelah.com^
 ||a.pg2.ir^
@@ -926,7 +919,6 @@
 ||139.my^
 ||13k.nz^
 ||15.tn^
-||153in.net^
 ||166.lv^
 ||173ch1.org^
 ||17mimei.club^
@@ -1045,7 +1037,6 @@
 ||2sap.com^
 ||2scan.co^
 ||2short.ai^
-||2shorter.com^
 ||2tea.ch^
 ||2tf.net^
 ||2tiny.in^
@@ -1072,7 +1063,6 @@
 ||301.tv^
 ||301l.ir^
 ||302.pl^
-||30na.ma^
 ||30t.me^
 ||30tools.com^
 ||31productions.de^
@@ -1117,6 +1107,7 @@
 ||4-bio.link^
 ||42jump.com^
 ||42l.fr^
+||42url.com^
 ||45h.it^
 ||46.fi^
 ||47.de^
@@ -1203,6 +1194,7 @@
 ||77url.com^
 ||7a.ink^
 ||7c34.com^
+||7fth.cc^
 ||7g7.ir^
 ||7i.nu^
 ||7i.se^
@@ -1245,7 +1237,6 @@
 ||99forward.com^
 ||99fw.in^
 ||99links.in^
-||99vpn.pro^
 ||9fx.org^
 ||9g9.org^
 ||9h.dk^
@@ -1261,7 +1252,6 @@
 ||9u9.de^
 ||9url.net^
 ||9vpsta1.com^
-||a.gg^
 ||a.nf^
 ||a0.fr^
 ||a11ypm.com^
@@ -1360,6 +1350,7 @@
 ||adfa.st^
 ||adfly.cc^
 ||adfoc.us^
+||adfractal.com^
 ||adialerts.com^
 ||adil.win^
 ||adjh.pt^
@@ -1683,7 +1674,6 @@
 ||audiof.com^
 ||augustinus.digital^
 ||aur.li^
-||aurelus.link^
 ||aus.md^
 ||author.to^
 ||autistic.training^
@@ -1902,7 +1892,6 @@
 ||biolook.net^
 ||biopagina.com^
 ||bioprofile.link^
-||bioqr.me^
 ||bioqrs.com^
 ||bioreling.com^
 ||biosite.info^
@@ -2101,7 +2090,6 @@
 ||bridg.ee^
 ||bridge.dev^
 ||brief.ly^
-||briefen.me^
 ||brightestbeginning.me^
 ||brightsci.io^
 ||briidge.life^
@@ -2252,6 +2240,8 @@
 ||casinurl.io^
 ||casio.link^
 ||caslinks.com^
+||casnest.com^
+||casqaro.com^
 ||casualient.com^
 ||catalio.co^
 ||catchingtherain.com^
@@ -2425,7 +2415,6 @@
 ||clicky.me^
 ||cliczy.com^
 ||clik.now^
-||clik.rip^
 ||clikk.in^
 ||clikr.ir^
 ||cliks.co^
@@ -2439,7 +2428,6 @@
 ||clipmy.link^
 ||clipperlink.com^
 ||clipurl.com^
-||clipurl.us^
 ||clipy.cx^
 ||cliq.ing^
 ||cliq.page^
@@ -2460,7 +2448,6 @@
 ||clktrack.com^
 ||cllab.co^
 ||clmp.me^
-||clockurl.com^
 ||clotplaynews.live^
 ||cloudfare.icu^
 ||cloudfronte.net^
@@ -2825,7 +2812,6 @@
 ||dhu.li^
 ||di.sn^
 ||dia.so^
-||diato.lol^
 ||dibb.me^
 ||did.li^
 ||diek.li^
@@ -2866,7 +2852,6 @@
 ||dl-protect.link^
 ||dl-rms.com^
 ||dl100.cc^
-||dld.bz^
 ||dlik.ch^
 ||dlpeace.com^
 ||dlsh.it^
@@ -2877,7 +2862,6 @@
 ||dmprd.com^
 ||dmreg.co^
 ||dmvrenew.com^
-||dn303.online^
 ||dna360.tw^
 ||dndii.com^
 ||dnt.st^
@@ -2973,7 +2957,6 @@
 ||durl.in^
 ||dus.im^
 ||dv.gd^
-||dviel.com^
 ||dvlr.it^
 ||dvo.tips^
 ||dvrv.ai^
@@ -3325,7 +3308,6 @@
 ||flattools.com^
 ||flbox.com^
 ||flexjetcareers.com^
-||flextrig.com^
 ||flic.kr^
 ||flickerlink.com^
 ||flickier.net^
@@ -3471,6 +3453,7 @@
 ||gacor22.me^
 ||gacor66.me^
 ||gacor99-vip.xyz^
+||gacora.biz^
 ||gacorbos.me^
 ||gacortangandewa.com^
 ||gacortexas.co^
@@ -3533,14 +3516,12 @@
 ||get-l.ink^
 ||get-modern.com^
 ||getabre.com^
-||getadsnow.org^
 ||getashorturl.com^
 ||getbio.co^
 ||getbiolink.com^
 ||getbiolink.me^
 ||getblue.me^
 ||getf.ly^
-||getfinefile.com^
 ||getlasso.co^
 ||getlickd.com^
 ||getlink.at^
@@ -3592,8 +3573,6 @@
 ||gjw.cx^
 ||gkurl.us^
 ||gl.am^
-||glatt.io^
-||glattly.com^
 ||glb.pw^
 ||glbass.com^
 ||glblctzn.co^
@@ -3717,7 +3696,6 @@
 ||gourl.me^
 ||gourl.onl^
 ||gourl.us^
-||gov.tw^
 ||govhub.me^
 ||gowedia.link^
 ||gowes.in^
@@ -3779,7 +3757,6 @@
 ||gyntekbusiness.com^
 ||h-ref.com^
 ||h1.nu^
-||h2mhridayff.com^
 ||h3x.ir^
 ||h5bio.com^
 ||ha4l.com^
@@ -3820,7 +3797,6 @@
 ||hec.su^
 ||heilynk.com^
 ||hellokity.xyz^
-||hellotxt.com^
 ||helo.ai^
 ||help-on.com^
 ||helvetqr.ch^
@@ -3868,7 +3844,6 @@
 ||hiturl.at^
 ||hivy.net^
 ||hjkl.fr^
-||hjl.me^
 ||hk6vdj4z.click^
 ||hko.nu^
 ||hl7.me^
@@ -4056,7 +4031,6 @@
 ||ikhti.ar^
 ||ikwer.com^
 ||iky.fr^
-||ikztf.com^
 ||ilang.in^
 ||ild.info^
 ||ilink-to.net^
@@ -4104,7 +4078,6 @@
 ||inkristal777.motorcycles^
 ||inlink.bio^
 ||inlnk.co^
-||inlnk.ru^
 ||inmusic.to^
 ||inpq.me^
 ||inrcup.com^
@@ -4623,9 +4596,9 @@
 ||lc.cx^
 ||lc-s.co^
 ||lccs.ovh^
+||lckyrll.com^
 ||lcp.ovh^
 ||lcut.in^
-||ldgr.info^
 ||ldjet.io^
 ||leakslinks.com^
 ||learn.to^
@@ -4644,6 +4617,7 @@
 ||less.al^
 ||lessnmore.net^
 ||lesterchan.net^
+||letsconnect.fun^
 ||letsharu.cc^
 ||letx.be^
 ||letz.kr^
@@ -4778,7 +4752,6 @@
 ||linkatra.com^
 ||linkaty.me^
 ||linkb.ee^
-||linkbby.com^
 ||linkbear.me^
 ||linkbee.com^
 ||linkbee.me^
@@ -4967,7 +4940,6 @@
 ||linkshorteners.com^
 ||linkshortify.com^
 ||linkshortner.net^
-||linkshortner.online^
 ||linkshrink.net^
 ||linkshrink.org^
 ||linksi.me^
@@ -4975,6 +4947,7 @@
 ||linkslave.com^
 ||linkslice.io^
 ||linksm.tech^
+||linksminify.com^
 ||linksnapro.com^
 ||linksnip.me^
 ||linksplit.io^
@@ -5009,6 +4982,7 @@
 ||linkverkorten.com^
 ||linkvertise.com^
 ||linkvertise.net^
+||linkvip88.org^
 ||linkvp.com^
 ||linkvs.com^
 ||linkwede.vip^
@@ -5266,6 +5240,7 @@
 ||m3mi.com^
 ||m42.pw^
 ||m4rk.org^
+||m5.gs^
 ||m5.lt^
 ||m7p.ir^
 ||maac.io^
@@ -5532,7 +5507,6 @@
 ||molok.link^
 ||momo.dm^
 ||mondoagram.com^
-||monetiza.co^
 ||monghaibon.live^
 ||monghainam.life^
 ||monly.id^
@@ -5615,7 +5589,6 @@
 ||munbyn.biz^
 ||mupf.me^
 ||murl.com^
-||murl.gg^
 ||murls.xyz^
 ||mut.lu^
 ||muth.io^
@@ -5773,7 +5746,6 @@
 ||neontools.io^
 ||nepolls.com^
 ||nerdleveltech.com^
-||net46.net^
 ||netbrandly.com^
 ||neti.cc^
 ||netizen303.org^
@@ -6031,7 +6003,6 @@
 ||openmylink.io^
 ||opent2.com^
 ||opf.sh^
-||opizo.com^
 ||opkale.me^
 ||opli.xyz^
 ||oplink.club^
@@ -6146,7 +6117,6 @@
 ||pastirokok.com^
 ||paths.to^
 ||pathslab.com^
-||paut.to^
 ||payfca.com^
 ||paymash.io^
 ||payskip.org^
@@ -6340,6 +6310,7 @@
 ||preferredds.com^
 ||prel.ink^
 ||premex.link^
+||premierbet.live^
 ||preml.ge^
 ||prendre-rendezvous.com^
 ||prephe.ro^
@@ -6423,7 +6394,6 @@
 ||purefla.sh^
 ||puri.na^
 ||purls.eu^
-||pushlimit.org^
 ||putar.link^
 ||putar.win^
 ||puugs.com^
@@ -6502,6 +6472,7 @@
 ||qraus.com^
 ||qrb.us^
 ||qrbee.net^
+||qrbiolink.com^
 ||qrcaard.com^
 ||qrcc.io^
 ||qrcc.me^
@@ -6542,7 +6513,6 @@
 ||qrme.be^
 ||qrmee.ru^
 ||qrnamic.com^
-||qrnesign.com^
 ||qrouton.jp^
 ||qrpathway.com^
 ||qrpol.com^
@@ -6599,7 +6569,6 @@
 ||r0m.me^
 ||r2c.one^
 ||r2c.ovh^
-||r303.de^
 ||r4u.in^
 ||r8z.cn^
 ||r9f.cn^
@@ -6628,7 +6597,6 @@
 ||rawabty.com^
 ||rayburn.link^
 ||rayzershort.com^
-||razi-link.ir^
 ||rb.gy^
 ||rb6.me^
 ||rbcz.io^
@@ -6688,7 +6656,6 @@
 ||redditlink.org^
 ||redilify.com^
 ||redir.ec^
-||redir.fr^
 ||redir.io^
 ||redir.is^
 ||redir.me^
@@ -6848,13 +6815,11 @@
 ||rsurl.site^
 ||rt.se^
 ||rtc.la^
-||rtedq.com^
 ||rtfo.site^
 ||rtk.tools^
 ||rtube.nl^
 ||rtvote.com^
 ||rtxt.co^
-||rubyurl.com^
 ||rumahlink.com^
 ||runi.surf^
 ||runty.link^
@@ -6990,7 +6955,6 @@
 ||schowmarketing.com^
 ||sck.io^
 ||sclix.com^
-||scm.community^
 ||scm.events^
 ||scmexpo.com^
 ||scnindustrial.com^
@@ -7131,7 +7095,6 @@
 ||sho.ae^
 ||sho.cat^
 ||sho.pe^
-||shoco.one^
 ||shoort.ch^
 ||shoort.io^
 ||shope.ee^
@@ -7230,6 +7193,7 @@
 ||shortenme.me^
 ||shortenmyurl.online^
 ||shortenn.org^
+||shortenn.site^
 ||shortenpay.com^
 ||shortenpro.com^
 ||shortenr.de^
@@ -7457,7 +7421,6 @@
 ||shrtn.app^
 ||shrtn.ee^
 ||shrtn.io^
-||shrtna.com^
 ||shrtq.link^
 ||shrtr.cc^
 ||shrtso.com^
@@ -7603,6 +7566,7 @@
 ||smal.lu^
 ||small.cat^
 ||smallit.cc^
+||smalllink.pro^
 ||smalllnk.com^
 ||smalltoolkit.com^
 ||smallu.link^
@@ -7673,6 +7637,7 @@
 ||snip.link^
 ||snip.ly^
 ||snip.ng^
+||snipi.io^
 ||snipify.net^
 ||snipitx.com^
 ||sniplify.me^
@@ -7834,7 +7799,6 @@
 ||stnonline.com^
 ||stoodsef.com^
 ||stor.ee^
-||stor.live^
 ||storagesch.com^
 ||storals.com^
 ||storeman.online^
@@ -8022,7 +7986,6 @@
 ||tconnx.link^
 ||tcp.pw^
 ||tcr.link^
-||tcrn.ch^
 ||tdi2u.com^
 ||tdotly.com^
 ||tdrive.li^
@@ -8117,7 +8080,6 @@
 ||thetinyurls.com^
 ||theuitly.com^
 ||theupconsult.com^
-||theurl.to^
 ||theurlshortener.com^
 ||thewee.link^
 ||thewriterstechstop.com^
@@ -8161,7 +8123,6 @@
 ||tiky.cc^
 ||tikybio.com^
 ||tilt.ltd^
-||timessquarefacts.com^
 ||timewatch.info^
 ||timnao.link^
 ||timxxx.ink^
@@ -8181,7 +8142,6 @@
 ||tiny.cc^
 ||tiny.do^
 ||tiny.ee^
-||tiny.ie^
 ||tiny.lt^
 ||tiny.ms^
 ||tiny.one^
@@ -8280,7 +8240,6 @@
 ||tlpjyh.com^
 ||tlrd.pl^
 ||tlrk.it^
-||tls.tc^
 ||tlsn.io^
 ||tlsurl.com^
 ||tlx.kr^
@@ -8341,6 +8300,7 @@
 ||toofficialwebsite.com^
 ||toolaxy.com^
 ||toolbites.com^
+||toolboxdaily.com^
 ||toolify.link^
 ||toolking.net^
 ||toolkingo.com^
@@ -8419,7 +8379,6 @@
 ||trimurl.co^
 ||trimurls.com^
 ||trisula88short.xyz^
-||tritri.my^
 ||trizlink.com^
 ||trk24.com^
 ||trks.ca^
@@ -8619,7 +8578,6 @@
 ||unclic.info^
 ||underswo.de^
 ||undrarmr.co^
-||unelma.io^
 ||unesa.me^
 ||unesa.xyz^
 ||uni.cf^
@@ -8717,8 +8675,6 @@
 ||url2s.com^
 ||url302x.icu^
 ||url302x.top^
-||url38x.com^
-||url39x.com^
 ||url4.eu^
 ||url4.uk^
 ||url5.eu^
@@ -8731,7 +8687,6 @@
 ||url777x.com^
 ||url77xx.com^
 ||url7x.com^
-||url84.com^
 ||url88.online^
 ||urla.ru^
 ||urlah.com^
@@ -8754,7 +8709,6 @@
 ||urlchecker.info^
 ||urlco.co^
 ||urlcort.com^
-||urlcover.com^
 ||urlcrop.com^
 ||urlcut.app^
 ||urlcut.at^
@@ -8763,7 +8717,6 @@
 ||urlday.cc^
 ||urlday.com^
 ||urldeclic.com^
-||urldirect21-1.org^
 ||urldn.com^
 ||urle.me^
 ||urlenco.de^
@@ -8777,7 +8730,6 @@
 ||urlfile.xyz^
 ||urlflea.com^
 ||urlforyou.com^
-||urlfy.pro^
 ||urlgeni.us^
 ||urlgit.com^
 ||urlgo.fr^
@@ -8790,7 +8742,6 @@
 ||urlified.com^
 ||urlify.cn^
 ||urlify.eu^
-||urlify.link^
 ||urlifypoint.com^
 ||urlifys.com^
 ||urlin.bio^
@@ -8835,7 +8786,6 @@
 ||urls.by^
 ||urls.direct^
 ||urls.fr^
-||urls.ie^
 ||urls.kr^
 ||urls.ovh^
 ||urls.to^
@@ -8847,7 +8797,6 @@
 ||urlshor.com^
 ||urlshort.ca^
 ||urlshort.click^
-||urlshort.co^
 ||urlshort.dev^
 ||urlshort.rest^
 ||urlshort.xyz^
@@ -9138,7 +9087,6 @@
 ||vshorturl.com^
 ||vsl.im^
 ||vt802.us^
-||vtity.com^
 ||vtns.io^
 ||vtred.co^
 ||vttje.top^
@@ -9393,7 +9341,6 @@
 ||x.se^
 ||x-d.me^
 ||x-i.me^
-||x-shrtn.com^
 ||x10.mx^
 ||x11.pw^
 ||x1a.eu^
@@ -9447,7 +9394,6 @@
 ||xn--0ca.co^
 ||xn--57h.ws^
 ||xn--a-4ka.eu^
-||xn--jvrr59b7kt3rm.com^
 ||xn--k28h.tk^
 ||xn--ka-uja.fr^
 ||xn--ms8h.st^
@@ -9498,7 +9444,6 @@
 ||xxs.pt^
 ||xxxdwz.cc^
 ||xxxdwz.co^
-||xxxdwz.com^
 ||xxxl.ink^
 ||xy.ar^
 ||xy2.eu^
@@ -9608,7 +9553,6 @@
 ||yuk.nu^
 ||yukibio.com^
 ||yul.is^
-||yun.ir^
 ||yurl.bio^
 ||yvjycr.com^
 ||yweb.com^
@@ -9672,6 +9616,7 @@
 ||zhort.de^
 ||zhort.link^
 ||zhx.su^
+||zi.ma^
 ||zi.pe^
 ||ziadi.co^
 ||zig.ht^
