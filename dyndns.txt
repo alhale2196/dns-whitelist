@@ -6,10 +6,10 @@
 ! Issues: https://github.com/hagezi/dns-blocklists/issues
 ! Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ! Expires: 8 hours
-! Last modified: 28 Nov 2026 15:51 UTC
-! Version: 2026.1128.1551.05
+! Last modified: 06 Dec 2026 03:15 UTC
+! Version: 2026.1206.0315.49
 ! Syntax: AdBlock
-! Number of entries: 1942
+! Number of entries: 1947
 !
 ||dyn.addr.tools^
 ||changeip.co.uk^
@@ -159,6 +159,7 @@
 ||almostmy.com^
 ||alwaraqoon.com^
 ||americanunfinished.com^
+||amsprich.com^
 ||anal-slavery.com^
 ||anastasion.com^
 ||aneisa.com^
@@ -170,7 +171,6 @@
 ||apps.dj^
 ||apptechservices.com^
 ||architecturevogue.com^
-||arenaceballos.com^
 ||aressco.tv^
 ||arquivirtual.com^
 ||as14627.net^
@@ -315,6 +315,7 @@
 ||cmirg.com^
 ||cnstefancelmare.ro^
 ||co19.kr^
+||coalnet.ru^
 ||coccimiglio.net^
 ||codns.com^
 ||colegiotorrevilano.es^
@@ -501,6 +502,7 @@
 ||duia.ro^
 ||duia.us^
 ||duiadns.net^
+||dumb1.com^
 ||dvr-ddns.com^
 ||dvrcam.info^
 ||dvrdns.org^
@@ -777,7 +779,6 @@
 ||from-wy.com^
 ||ftp.sh^
 ||ftp1.biz^
-||ftp21.net^
 ||ftpaccess.cc^
 ||ftpserver.biz^
 ||fuettertdasnetz.de^
@@ -1039,6 +1040,7 @@
 ||is-saved.org^
 ||is-slick.com^
 ||is-uberleet.com^
+||is-very.fun^
 ||is-very-bad.org^
 ||is-very-evil.org^
 ||is-very-good.org^
@@ -1364,6 +1366,7 @@
 ||noip.net^
 ||noip.network^
 ||noip.pl^
+||noip.store^
 ||noip.us^
 ||noip.website^
 ||noip-monitor.com^
@@ -1379,6 +1382,7 @@
 ||now-dns.net^
 ||now-dns.org^
 ||nowddns.com^
+||ns01.biz^
 ||ns01.info^
 ||ns01.us^
 ||ns02.biz^
@@ -1535,6 +1539,7 @@
 ||redirectme.net^
 ||redundantdns.com^
 ||reijn.org^
+||remoteaccess.me^
 ||remotecam.nu^
 ||remotewire.net^
 ||resolve.bar^
@@ -1564,7 +1569,6 @@
 ||sannon-stamm.com^
 ||saves-the-whales.com^
 ||scay.net^
-||schrottspiele.de^
 ||scieron.com^
 ||scottlewisonline.com^
 ||scottstreit.com^
@@ -1901,6 +1905,7 @@
 ||ww4.us^
 ||www1.biz^
 ||wwwhost.biz^
+||wwwhost.us^
 ||x1dns.com^
 ||x24hr.com^
 ||x443.pw^
