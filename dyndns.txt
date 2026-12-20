@@ -6,10 +6,10 @@
 ! Issues: https://github.com/hagezi/dns-blocklists/issues
 ! Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ! Expires: 8 hours
-! Last modified: 10 Dec 2026 15:14 UTC
-! Version: 2026.1210.1514.17
+! Last modified: 14 Dec 2026 15:13 UTC
+! Version: 2026.1214.1513.11
 ! Syntax: AdBlock
-! Number of entries: 1905
+! Number of entries: 1887
 !
 ||dyn.addr.tools^
 ||changeip.co.uk^
@@ -70,7 +70,6 @@
 ||0x.no^
 ||100mountain.com^
 ||10dv.com^
-||10x.es^
 ||120v.ac^
 ||123ddns.com^
 ||1337.cx^
@@ -185,7 +184,6 @@
 ||at-band-camp.net^
 ||ath.cx^
 ||atholdinginc.com^
-||atlantatruckdrivingschool.us^
 ||auraria.org^
 ||authorizeddns.net^
 ||authorizeddns.org^
@@ -324,7 +322,6 @@
 ||conditsis.com^
 ||contepsa.com^
 ||coolpage.biz^
-||coplien.org^
 ||corbina.ru^
 ||coreytech.com^
 ||couchpotatofries.org^
@@ -476,7 +473,6 @@
 ||dray-dns.de^
 ||drayddns.com^
 ||draydns.de^
-||dropfiles.net^
 ||drunkensailor.org^
 ||dsmtp.com^
 ||dtdns.com^
@@ -620,7 +616,6 @@
 ||epac.to^
 ||epicgamer.org^
 ||epicmilk.com^
-||eptechguys.com^
 ||esmtp.biz^
 ||essentialventure.com^
 ||essexregional.org^
@@ -674,7 +669,6 @@
 ||flashserv.net^
 ||flat4free.com^
 ||flazzard.com^
-||fleetmanagement.biz^
 ||flexiblegeeks.com^
 ||flick2.me^
 ||flick2.net^
@@ -832,7 +826,6 @@
 ||ham-radio-op.net^
 ||hamshack.info^
 ||happyforever.com^
-||hatenboer.org^
 ||hbmc.net^
 ||health-carereform.com^
 ||her.name^
@@ -898,7 +891,6 @@
 ||humboldtoils.com^
 ||humorvisite.eu^
 ||hunnur.com^
-||hyperhost.icu^
 ||iamallama.com^
 ||iamgr.com^
 ||iask.in^
@@ -1388,7 +1380,6 @@
 ||onthewifi.com^
 ||ooguy.com^
 ||opik.net^
-||opior.com^
 ||oray.com^
 ||oray.in^
 ||oray.me^
@@ -1505,7 +1496,6 @@
 ||recyclesolutionsllc.com^
 ||redirectme.net^
 ||redundantdns.com^
-||reijn.org^
 ||remoteaccess.me^
 ||remotecam.nu^
 ||remotewire.net^
@@ -1514,7 +1504,6 @@
 ||ro.lt^
 ||robinhud.com^
 ||robot-armies.com^
-||rockingwranchinc.com^
 ||ron.si^
 ||root.sx^
 ||root64.de^
@@ -1559,7 +1548,6 @@
 ||sendsmtp.com^
 ||sequoiapartners.com^
 ||serendipityshores.com^
-||serprise.com^
 ||servebbs.com^
 ||servebbs.net^
 ||servebbs.org^
@@ -1705,18 +1693,15 @@
 ||tempors.com^
 ||texasdollies.com^
 ||tftpd.net^
-||tgssys.com^
 ||thatip.com^
 ||thddns.net^
 ||the-button.com^
 ||thehomeserver.net^
-||themcmillans.org^
 ||thenest.org^
 ||thenme.net^
 ||theoceanforest.com^
 ||thesemmels.com^
 ||theworkpc.com^
-||thingsnewandused.com^
 ||thruhere.net^
 ||ticp.net^
 ||ticp.vip^
@@ -1752,7 +1737,6 @@
 ||ucvradio.cl^
 ||udp64.de^
 ||ufcfan.org^
-||ufodns.com^
 ||ugo.si^
 ||uicp.cn^
 ||uicp.fun^
@@ -1767,7 +1751,6 @@
 ||uni.cx^
 ||unibutton.com^
 ||unitedhardwood.com^
-||universalonline.com^
 ||unusualperson.com^
 ||updatecache.net^
 ||upperrealm.com^
@@ -1886,7 +1869,6 @@
 ||ydns.io^
 ||ygto.com^
 ||yi.org^
-||yiannamarie.com^
 ||yicp.fun^
 ||yiff.fi^
 ||yn.lt^
